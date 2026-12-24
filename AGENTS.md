@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # Networking Roadmap | SACE Networks & Infrastructure — agent instructions
 
-Repo `sace-roadmap-networking` (folder `roadmaps/networking-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-networking` (folder `association/roadmaps/networking-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
