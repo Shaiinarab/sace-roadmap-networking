@@ -41,7 +41,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 footer a{color:var(--accent)}
 @media(max-width:640px){.navlinks{display:none}}
 </style>
-<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css"></head>
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/topic.css">
+</head>
 <body>
 <a class="skip" href="#main">پرش به محتوای اصلی</a>
 <div class="top"><span>SACE · Networks &amp; Infrastructure</span><b>sace-roadmap-networking</b></div>
@@ -54,12 +57,15 @@ footer a{color:var(--accent)}
 <nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>خودارزیابی کوتاه</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a><a href="stages.html"><span class="n">06</span>مراحل</a></nav>
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
+<div class="rp-copy">
 <p class="eyebrow">NETWORKS &amp; INFRASTRUCTURE ROADMAP</p>
 <h1>از پکت تا زیرساخت؛<br>شبکه را با دست خودت بساز<br>و با چشم خودت ببین.</h1>
 <p>این نقشه‌راه مسیر عملی یادگیری شبکه‌های کامپیوتری در اکوسیستم SACE است؛ از مدل TCP/IP و آدرس‌دهی تا سوییچینگ، روتینگ، DNS، شبکه لینوکس و مجازی‌سازی. هر مرحله یک خروجی قابل مشاهده دارد: یک capture، یک توپولوژی، یک سرویس در حال اجرا. مقدماتی تا پیشرفته، خودخوان و پروژه‌محور.</p>
 <div class="pills"><span class="pill">TCP/IP</span><span class="pill">Subnetting &amp; IPv6</span><span class="pill">Switching / Routing</span><span class="pill">DNS · DHCP · TLS</span><span class="pill">Linux Networking</span><span class="pill">Virtualization</span></div>
 <a class="cta" href="#roadmap">شروع مسیر</a>
 <a class="nav-cta" href="https://shaiinarab.github.io/sace-hub/">بازگشت به هاب</a>
+</div>
+<div class="rp-art" aria-hidden="true"><img src="./assets/hero.svg" alt="" width="560" height="420" loading="eager"></div>
 </div></section><section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «شبکه» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطه شروع صادقانه مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن هم یک آزمون تشخیصی پایین صفحه هست که نقطه شروع پیشنهادی را نشان می‌دهد.</p><ul class="sace-reqs"><li><b>فهم پایه کامپیوتر</b><span>فایل، پوشه و مرورگر را بلد باشی کافی است؛ شبکه از صفر ساخته می‌شود.</span></li><li><b>یک لپ‌تاپ برای شبیه‌ساز</b><span>GNS3/Packet Tracer روی لپ‌تاپ معمولی کار می‌کند؛ آزمایشگاه لازم نیست.</span></li><li><b>دسترسی به اینترنت (ابتدا)</b><span>برای دانلود ابزار و RFCها؛ بعد از آن بیشتر تمرین‌ها آفلاین‌اند.</span></li><li><b>صبر برای subnetting</b><span>مرحله ۲ ریاضی کوچک دارد؛ با تمرین کاغذی قوی می‌شود.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۷ مرحله + پروژه پایانی</span><span class="sace-tag">تمرکز عملی: Wireshark و شبیه‌ساز</span><span class="sace-tag">بدون سخت‌افزار شبکه</span></div></section>
 
 <section class="section" id="roadmap"><div class="wrap">
